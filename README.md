@@ -1,4 +1,8 @@
-# Superstore--Retail-Business-Dashboard
+## Executive Dashboard Preview
+
+![Executive Superstore Retail Dashboard](SuperStore%20Retail%20Dashboard%20Full.png)
+
+The executive dashboard provides a consolidated view of retail sales, profitability, customer segmentation, regional performance, product performance, and historical sales trends.
 
 # Executive Superstore Retail Business Intelligence Dashboard
 
