@@ -3,6 +3,21 @@
 ![Executive Superstore Retail Dashboard](SuperStore%20Retail%20Dashboard%20Full.png)
 
 The executive dashboard provides a consolidated view of retail sales, profitability, customer segmentation, regional performance, product performance, and historical sales trends.
+## Star Schema Data Model
+
+![Superstore Data Model](Superstore_data_model.png)
+
+The dimensional data model consists of one central fact table and four dimension tables:
+
+- Superstore Sales (Fact Table)
+- DimProduct
+- DimCustomer
+- DimGeography
+- DimDate
+
+The model uses one-to-many relationships and single-direction filtering to support DAX calculations, time intelligence, profitability analysis, and interactive business reporting.
+
+---
 
 # Executive Superstore Retail Business Intelligence Dashboard
 
